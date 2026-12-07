@@ -3,6 +3,19 @@
 ประวัติการเปลี่ยนแปลงของ OSnagit ตั้งแต่รุ่น 0.1.12 (รุ่นใหม่อยู่บนสุด) ดาวน์โหลดตัวติดตั้งได้ที่หน้า [Releases](https://github.com/kriangdet-chuaboonjun/OSnagit-Releases/releases)
 แต่ละรุ่นแบ่งเป็น **เพิ่ม** / **เปลี่ยน** / **แก้ไข**
 
+## [0.1.29] - 2026-12-07
+
+### เปลี่ยน
+
+- **OCR** อัปเกรดโมเดลอ่านภาษาไทยเป็น OpenThai2.2-OCR-Text 2.2.1
+- **Settings > Library** แสดงรุ่นของ OpenThai ที่ติดตั้งอยู่ใต้สวิตช์ **อ่านภาษาไทยด้วย OpenThai**
+
+### แก้ไข
+
+- **Pin Region** หน้าต่างหลักไม่หายวูบเมื่อทับกรอบที่ปักไว้ หาก Windows ตัดหน้าต่างออกจากภาพไม่ได้ จะซ่อนชั่วคราวเพื่ออ่านภาพด้านหลัง
+- **จับภาพแบบเลื่อน** เตือนเมื่อช่วงซ้อนของภาพยืนยันระยะเลื่อนไม่ได้ เช่น ช่องว่างท้ายหน้า
+- **Library** รายการหมวดหมู่ในแถบด้านข้างไม่ขยับเมื่อเลื่อนโฟกัสด้วยคีย์บอร์ด
+
 ## [0.1.28] - 2026-11-30
 
 ### เพิ่ม
@@ -215,6 +228,7 @@
 - Editor บันทึกการแก้ไขให้อัตโนมัติเมื่อสลับไปที่ Library และยังกด Ctrl+S เพื่อบันทึกได้เหมือนเดิม แถบเครื่องมือด้านบนกระชับขึ้น
 - Settings จัดหมวดใหม่ด้วยแถบนำทางด้านซ้าย การตรวจหาอัปเดตย้ายมาอยู่ในหมวด **ทั่วไป**
 
+[0.1.29]: https://github.com/kriangdet-chuaboonjun/OSnagit-Releases/releases/tag/v0.1.29
 [0.1.28]: https://github.com/kriangdet-chuaboonjun/OSnagit-Releases/releases/tag/v0.1.28
 [0.1.27]: https://github.com/kriangdet-chuaboonjun/OSnagit-Releases/releases/tag/v0.1.27
 [0.1.24]: https://github.com/kriangdet-chuaboonjun/OSnagit-Releases/releases/tag/v0.1.24
