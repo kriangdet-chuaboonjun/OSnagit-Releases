@@ -3,6 +3,12 @@
 ประวัติการเปลี่ยนแปลงของ OSnagit ตั้งแต่รุ่น 0.1.12 (รุ่นใหม่อยู่บนสุด) ดาวน์โหลดตัวติดตั้งได้ที่หน้า [Releases](https://github.com/kriangdet-chuaboonjun/OSnagit-Releases/releases)
 แต่ละรุ่นแบ่งเป็น **เพิ่ม** / **เปลี่ยน** / **แก้ไข**
 
+## [0.1.31] - 2026-12-08
+
+### แก้ไข
+
+- **Library** เลื่อนลงไปดูภาพเก่าแล้วดับเบิลคลิก จะเปิดภาพตรงกับภาพย่อที่เลือก (ก่อนหน้านี้ภาพย่อบางช่องยังแสดงภาพเดิมค้างไว้ จึงเปิดได้ภาพอื่น)
+
 ## [OSnagit 0.1.30](https://github.com/kriangdet-chuaboonjun/OSnagit-Releases/releases/tag/v0.1.30) — 2026-12-07
 
 ### เปลี่ยน
@@ -235,6 +241,7 @@
 - Editor บันทึกการแก้ไขให้อัตโนมัติเมื่อสลับไปที่ Library และยังกด Ctrl+S เพื่อบันทึกได้เหมือนเดิม แถบเครื่องมือด้านบนกระชับขึ้น
 - Settings จัดหมวดใหม่ด้วยแถบนำทางด้านซ้าย การตรวจหาอัปเดตย้ายมาอยู่ในหมวด **ทั่วไป**
 
+[0.1.31]: https://github.com/kriangdet-chuaboonjun/OSnagit-Releases/releases/tag/v0.1.31
 [0.1.29]: https://github.com/kriangdet-chuaboonjun/OSnagit-Releases/releases/tag/v0.1.29
 [0.1.28]: https://github.com/kriangdet-chuaboonjun/OSnagit-Releases/releases/tag/v0.1.28
 [0.1.27]: https://github.com/kriangdet-chuaboonjun/OSnagit-Releases/releases/tag/v0.1.27
